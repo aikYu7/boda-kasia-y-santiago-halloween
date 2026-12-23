@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasia &amp; Santiago — Velada Macabra · Boda &amp; 20 Aniversario · 26 de junio de 2027</title>
+  <meta name="description" content="Celebramos nuestra boda y 20 aniversario en una deliciosa velada gótica estilo Familia Addams el sábado 26 de junio de 2027 en la Barraca Fang i Pallús, El Palmar (Valencia).">
+  <meta name="theme-color" content="#0B0A0C">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230B0A0C' stroke='%23B89552' stroke-width='2'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23D96B27'/%3E%3Cpath d='M30 18 Q32 11 36 14' fill='none' stroke='%23B89552' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='23,31 28,28 28,34' fill='%230B0A0C'/%3E%3Cpolygon points='41,31 36,28 36,34' fill='%230B0A0C'/%3E%3Cpath d='M22 39 Q32 46 42 39 L39 42 L35 39 L32 43 L29 39 L25 42 Z' fill='%230B0A0C'/%3E%3C/svg%3E">
+
+  <!-- Tipografías victorianas y editoriales con soporte completo ES / VA / PL (Latin Extended) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Textura sutil de damasco victoriano y grano cinematográfico -->
+  <div class="damask-overlay" aria-hidden="true"></div>
+  <div class="vignette-overlay" aria-hidden="true"></div>
+
+  <!-- Canvas nocturno de bruma, ascuas de calabaza y murciélagos -->
+  <canvas id="night-canvas" class="night-canvas" aria-hidden="true"></canvas>
+
+  <!-- Barra superior de progreso en latón y carmesí -->
+  <div class="reading-thread" aria-hidden="true">
+    <div class="reading-thread-bar" id="reading-progress"></div>
+  </div>
+
+  <!-- CABECERA GÓTICA CON TELARAÑAS DE FORJA -->
+  <header class="site-header" id="site-header">
+    <!-- Telarañas delicadas en esquinas de cabecera -->
+    <svg class="header-web header-web-left" viewBox="0 0 120 90" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="0.9">
+        <line x1="0" y1="0" x2="115" y2="12"/>
+        <line x1="0" y1="0" x2="95" y2="48"/>
+        <line x1="0" y1="0" x2="62" y2="78"/>
+        <line x1="0" y1="0" x2="22" y2="88"/>
+        <path d="M26 3 Q22 14 15 21 Q8 26 5 26"/>
+        <path d="M55 6 Q46 25 32 39 Q18 48 11 49"/>
+        <path d="M84 9 Q70 36 48 58 Q28 70 17 71"/>
+        <path d="M110 12 Q90 45 61 75 Q36 86 22 86"/>
+      </g>
+    </svg>
+    <svg class="header-web header-web-right" viewBox="0 0 120 90" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="0.9">
+        <line x1="120" y1="0" x2="5" y2="12"/>
+        <line x1="120" y1="0" x2="25" y2="48"/>
+        <line x1="120" y1="0" x2="58" y2="78"/>
+        <line x1="120" y1="0" x2="98" y2="88"/>
+        <path d="M94 3 Q98 14 105 21 Q112 26 115 26"/>
+        <path d="M65 6 Q74 25 88 39 Q102 48 109 49"/>
+        <path d="M36 9 Q50 36 72 58 Q92 70 103 71"/>
+        <path d="M10 12 Q30 45 59 75 Q84 86 98 86"/>
+      </g>
+    </svg>
+
+    <div class="container header-grid">
+      <nav class="nav-left" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#plan" class="nav-link" data-section="plan" data-i18n="nav.plan">Plan de la velada</a></li>
+          <li><a href="#ubicacion" class="nav-link" data-section="ubicacion" data-i18n="nav.location">La Mansión</a></li>
+          <li><a href="#dress-code" class="nav-link" data-section="dress-code" data-i18n="nav.dress">Etiqueta</a></li>
+          <li><a href="#mas-info" class="nav-link" data-section="mas-info" data-i18n="nav.moreInfo">Más info</a></li>
+        </ul>
+      </nav>
+
+      <a href="#inicio" class="brand" aria-label="Kasia &amp; Santiago — Inicio">
+        <span class="brand-names">Kasia <span class="brand-amp">&amp;</span> Santiago</span>
+      </a>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="va" aria-pressed="false">VA</button>
+          <button type="button" class="lang-btn" data-lang="pl" aria-pressed="false">PL</button>
+        </div>
+
+        <a href="#rsvp" class="btn-nav-rsvp" data-i18n="nav.rsvp">Asistencia</a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú">
+          <span class="menu-toggle-label" data-i18n="nav.menu">Menú</span>
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENÚ MÓVIL GÓTICO FULL-SCREEN -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner container">
+      <div class="mobile-drawer-meta">
+        <span data-i18n="hero.eyebrow">Nuestra boda · 20 aniversario · 2007 – 2027</span>
+      </div>
+      <nav aria-label="Menú móvil">
+        <ul class="mobile-nav-list">
+          <li><a href="#inicio" class="mobile-nav-link"><span class="idx">00</span><span data-i18n="nav.home">Inicio</span></a></li>
+          <li><a href="#bienvenida" class="mobile-nav-link"><span class="idx">01</span><span data-i18n="welcome.title">Bienvenidos a la Mansión</span></a></li>
+          <li><a href="#plan" class="mobile-nav-link"><span class="idx">02</span><span data-i18n="nav.plan">Plan de la velada</span></a></li>
+          <li><a href="#ubicacion" class="mobile-nav-link"><span class="idx">03</span><span data-i18n="nav.location">La Mansión</span></a></li>
+          <li><a href="#como-llegar" class="mobile-nav-link"><span class="idx">04</span><span data-i18n="gettingThere.title">Cómo llegar entre la bruma</span></a></li>
+          <li><a href="#dress-code" class="mobile-nav-link"><span class="idx">05</span><span data-i18n="nav.dress">Etiqueta</span></a></li>
+          <li><a href="#mas-info" class="mobile-nav-link"><span class="idx">06</span><span data-i18n="moreInfo.title">Secretos y más info</span></a></li>
+          <li><a href="#rsvp" class="mobile-nav-link mobile-nav-link-accent"><span class="idx">07</span><span data-i18n="nav.rsvp">Asistencia</span></a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <span data-i18n="hero.cardVenue">Barraca Fang i Pallús · El Palmar, Valencia</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 00. PORTADA / HERO FAMILIA ADDAMS -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-primary">
+          <div class="eyebrow-row reveal-up">
+            <span class="ornament-flourish" aria-hidden="true">❧</span>
+            <p class="eyebrow">
+              <span data-i18n="hero.eyebrowLabel">Nuestra boda · 20 aniversario</span><span class="eyebrow-sep" aria-hidden="true"> · </span><span class="eyebrow-years">2007 – 2027</span>
+            </p>
+            <span class="ornament-flourish ornament-flip" aria-hidden="true">❧</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="title-line"><span class="title-line-inner">Kasia <em class="hero-amp">&amp;</em></span></span>
+            <span class="title-line"><span class="title-line-inner">Santiago</span></span>
+          </h1>
+
+          <p class="hero-subtitle reveal-up">
+            <span class="subtitle-ornament" aria-hidden="true">✦</span>
+            <span data-i18n="hero.subtitle">26 de junio de 2027 · El Palmar, Valencia</span>
+            <span class="subtitle-ornament" aria-hidden="true">✦</span>
+          </p>
+
+          <p class="hero-meta reveal-up" data-i18n="hero.meta">
+            Veinte años en las sombras merecen una velada deliciosamente macabra entre calabazas, monstruos de buena educación y los arrozales de la Albufera.
+          </p>
+
+          <div class="hero-actions reveal-up">
+            <a href="#rsvp" class="btn-crimson magnet-target" id="hero-cta-rsvp">
+              <span class="btn-text" data-i18n="hero.ctaRsvp">Confirmar asistencia</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="#plan" class="btn-brass-link">
+              <span data-i18n="hero.ctaPlan">Ver horario</span>
+              <span class="btn-brass-diamond" aria-hidden="true">◆</span>
+            </a>
+          </div>
+
+          <div class="hero-guest-badge reveal-up">
+            <svg class="mini-pumpkin-svg" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M15 7 C15 4 17 3 19 4" fill="none" stroke="#B89552" stroke-width="2" stroke-linecap="round"/>
+              <ellipse cx="16" cy="18" rx="11" ry="9" fill="#D96B27"/>
+              <ellipse cx="16" cy="18" rx="6" ry="9" fill="#E67D35" opacity="0.5"/>
+              <polygon points="10,16 14,14 13,18" fill="#0B0A0C"/>
+              <polygon points="22,16 18,14 19,18" fill="#0B0A0C"/>
+              <path d="M10 21 Q16 25 22 21 L20 23 L18 21 L16 24 L14 21 L12 23 Z" fill="#0B0A0C"/>
+            </svg>
+            <span data-i18n="hero.cardNote">Celebración solo para adultos · Edición Halloween &amp; Familia Addams</span>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Retrato victoriano enmarcado + Tarjeta de cuenta atrás vigilada por "Cosa" -->
+        <aside class="hero-stage reveal-up">
+          <div class="ornate-frame tilted-card" data-tilt>
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+            <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+            <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+            <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+            <figure class="hero-art-figure">
+              <img
+                src="images/hero-mansion.jpg"
+                alt="Barraca Fang i Pallús bajo la luna llena rodeada de calabazas iluminadas, un gato negro y monstruos victorianos junto a la verja"
+                data-i18n-alt="photos.altHero"
+                class="hero-art-img"
+                width="1152"
+                height="864"
+                fetchpriority="high"
+                decoding="async">
+            </figure>
+          </div>
+
+          <!-- Tarjeta de cuenta atrás carmesí y latón con "Cosa" interactiva -->
+          <div class="countdown-plaque" id="countdown-plaque">
+            <!-- Botón easter-egg: "Cosa" (la mano traviesa de la Familia Addams) -->
+            <button type="button" class="thing-hand-btn" id="thing-btn" aria-label="Chasquear los dedos con Cosa" title="¡Chas-chas!">
+              <svg class="thing-svg" viewBox="0 0 88 76" aria-hidden="true">
+                <!-- Silueta elegante de mano victoriana caminando sobre los dedos -->
+                <path d="M22 66 C18 54 15 44 19 36 C21 32 25 32 26 37 L29 48 L31 24 C32 18 37 18 38 24 L40 43 L44 17 C45 11 51 11 51 18 L52 43 L58 23 C60 18 66 20 64 26 L58 49 L68 38 C72 34 77 38 73 44 L61 61 C56 68 48 71 39 71 C29 71 24 69 22 66 Z" fill="#D5C6B3" stroke="#3D2C24" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M27 56 C33 52 46 52 55 56" fill="none" stroke="#8C6E58" stroke-width="1.4" stroke-linecap="round"/>
+                <path d="M31 35 L37 35 M44 31 L50 31 M56 36 L62 37" stroke="#8C6E58" stroke-width="1.2" stroke-linecap="round"/>
+                <!-- Puño de camisa victoriano -->
+                <path d="M21 65 C30 62 49 62 58 65 L54 73 C45 75 31 75 24 72 Z" fill="#171316" stroke="#B89552" stroke-width="1.6"/>
+              </svg>
+              <span class="thing-snap-bubble" id="thing-bubble" aria-live="polite">¡Chas, chas!</span>
+            </button>
+
+            <!-- Calabacita decorativa junto a Cosa -->
+            <button type="button" class="pumpkin-spark-btn" id="hero-pumpkin-btn" aria-label="Encender brasa de calabaza" title="Calabaza encantada">
+              <svg viewBox="0 0 48 44" aria-hidden="true">
+                <path d="M23 10 C23 5 26 3 29 5" fill="none" stroke="#B89552" stroke-width="2.5" stroke-linecap="round"/>
+                <ellipse cx="24" cy="25" rx="18" ry="14" fill="#C4561A"/>
+                <ellipse cx="24" cy="25" rx="12" ry="14" fill="#D96B27"/>
+                <ellipse cx="24" cy="25" rx="6" ry="14" fill="#E8843A"/>
+                <polygon points="14,22 20,19 19,25" fill="#120906"/>
+                <polygon points="34,22 28,19 29,25" fill="#120906"/>
+                <polygon points="24,24 22,27 26,27" fill="#120906"/>
+                <path d="M13 30 Q24 37 35 30 L32 33 L28 30 L24 34 L20 30 L16 33 Z" fill="#120906"/>
+                <polygon points="15,22 19,20 18.5,24" fill="#FFD166" opacity="0.85"/>
+                <polygon points="33,22 29,20 29.5,24" fill="#FFD166" opacity="0.85"/>
+                <path d="M15 31 Q24 35.5 33 31" fill="none" stroke="#FFD166" stroke-width="1.4" opacity="0.85"/>
+              </svg>
+            </button>
+
+            <div class="plaque-header">
+              <span class="plaque-label" data-i18n="hero.countdownTitle">Cuenta atrás para la velada</span>
+              <span class="plaque-hours">12:00 — 22:15 H</span>
+            </div>
+
+            <div class="countdown" id="wedding-countdown" aria-label="Cuenta atrás">
+              <div class="countdown-cell">
+                <span class="countdown-num" id="cd-days">---</span>
+                <span class="countdown-label" data-i18n="countdown.days">días</span>
+              </div>
+              <span class="countdown-dot" aria-hidden="true">·</span>
+              <div class="countdown-cell">
+                <span class="countdown-num" id="cd-hours">--</span>
+                <span class="countdown-label" data-i18n="countdown.hours">horas</span>
+              </div>
+              <span class="countdown-dot" aria-hidden="true">·</span>
+              <div class="countdown-cell">
+                <span class="countdown-num" id="cd-mins">--</span>
+                <span class="countdown-label" data-i18n="countdown.mins">min</span>
+              </div>
+              <span class="countdown-dot" aria-hidden="true">·</span>
+              <div class="countdown-cell">
+                <span class="countdown-num" id="cd-secs">--</span>
+                <span class="countdown-label" data-i18n="countdown.secs">seg</span>
+              </div>
+            </div>
+
+            <div class="plaque-venue" data-i18n="hero.cardVenue">Barraca Fang i Pallús · El Palmar, Valencia</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CINTA CINÉTICA GÓTICA CON CALABAZAS Y MURCIÉLAGOS -->
+    <div class="velocity-band" aria-hidden="true">
+      <div class="velocity-track" id="velocity-track">
+        <span class="velocity-chunk" data-i18n="marquee.line">VELADA MACABRA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · CALABAZAS · ARROCES Y PÓCIMAS · BAILE DE MONSTRUOS · ORXATA · 26 JUNIO 2027 ·&nbsp;</span>
+        <span class="velocity-chunk" data-i18n="marquee.line">VELADA MACABRA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · CALABAZAS · ARROCES Y PÓCIMAS · BAILE DE MONSTRUOS · ORXATA · 26 JUNIO 2027 ·&nbsp;</span>
+        <span class="velocity-chunk" data-i18n="marquee.line">VELADA MACABRA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · CALABAZAS · ARROCES Y PÓCIMAS · BAILE DE MONSTRUOS · ORXATA · 26 JUNIO 2027 ·&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- 01. BIENVENIDOS A LA MANSIÓN -->
+    <section id="bienvenida" class="section section-obsidian">
+      <div class="container editorial-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">01 · CAPÍTULO I</span>
+          <h2 class="section-heading" data-i18n="welcome.title">Bienvenidos a la Mansión</h2>
+          <p class="chapter-coord">VLC 39°28'N &harr; WAW 52°13'N</p>
+
+          <figure class="editorial-portrait ornate-frame-sm">
+            <img
+              src="images/couple-gothic.jpg"
+              alt="Kasia y Santiago vestidos de negro gótico caminando de la mano entre calabazas encendidas hacia la luna llena sobre la Albufera"
+              data-i18n-alt="photos.altCouple"
+              width="864"
+              height="1152"
+              decoding="async">
+          </figure>
+        </div>
+
+        <div class="section-content-col">
+          <div class="gothic-quote-mark" aria-hidden="true">❝</div>
+          <p class="welcome-statement scroll-reveal-text" id="welcome-statement" data-i18n="welcome.body">
+            Veinte años después de unir nuestros destinos entre Valencia y Varsovia, abrimos las verjas de la Albufera para celebrarlo con un toque deliciosamente siniestro: boda, arroces, buena música y una reunión de criaturas encantadoras —es decir, nuestra familia y amigos.
+          </p>
+
+          <!-- Pequeña galería de huéspedes ilustres (monstruos victorianos en grabado latón) -->
+          <div class="monster-roster reveal-up" aria-label="Anfitriones nocturnos">
+            <div class="monster-chip">
+              <svg class="monster-icon" viewBox="0 0 40 40" aria-hidden="true">
+                <path d="M5 22 Q12 10 20 18 Q28 10 35 22 Q29 20 25 25 Q22 21 20 26 Q18 21 15 25 Q11 20 5 22 Z" fill="currentColor"/>
+                <circle cx="18" cy="18" r="1.2" fill="#0B0A0C"/>
+                <circle cx="22" cy="18" r="1.2" fill="#0B0A0C"/>
+              </svg>
+              <span data-i18n="welcome.host1">Murciélagos de etiqueta</span>
+            </div>
+            <div class="monster-chip">
+              <svg class="monster-icon" viewBox="0 0 40 40" aria-hidden="true">
+                <circle cx="20" cy="19" r="11" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="16" cy="18" r="2.2" fill="currentColor"/>
+                <circle cx="24" cy="18" r="2.2" fill="currentColor"/>
+                <path d="M18.5 23 L20 21 L21.5 23 Z" fill="currentColor"/>
+                <path d="M15 28 L15 33 M18.3 29 L18.3 33 M21.7 29 L21.7 33 M25 28 L25 33" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              <span data-i18n="welcome.host2">Caballeros esqueleto</span>
+            </div>
+            <div class="monster-chip">
+              <svg class="monster-icon" viewBox="0 0 40 40" aria-hidden="true">
+                <path d="M19 10 C19 6 22 5 24 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <ellipse cx="20" cy="23" rx="13" ry="10" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <polygon points="13,20 18,18 17,23" fill="currentColor"/>
+                <polygon points="27,20 22,18 23,23" fill="currentColor"/>
+                <path d="M13 27 Q20 31 27 27" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+              <span data-i18n="welcome.host3">Calabazas de la Albufera</span>
+            </div>
+          </div>
+
+          <div class="notice-gothic reveal-up" role="note">
+            <div class="notice-tag">
+              <span class="candle-dot" aria-hidden="true"></span>
+              <span data-i18n="welcome.adultsTag">Decreto de la Mansión</span>
+            </div>
+            <p class="notice-text">
+              <strong data-i18n="welcome.adultsTitle">Evento solo para adultos:</strong>
+              <span data-i18n="welcome.adultsBody">Adoramos a los pequeños monstruos, pero por logística del espacio esta velada es exclusivamente para adultos (sin niños).</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PLAN DE LA VELADA (HILO DE LATÓN + VELAS ENCENDIDAS + GRABADOS DE MONSTRUOS) -->
+    <section id="plan" class="section section-crypt">
+      <div class="container timeline-grid">
+        <div class="timeline-sticky">
+          <span class="chapter-num">02 · CAPÍTULO II</span>
+          <h2 class="section-heading" data-i18n="plan.title">Plan de la velada</h2>
+          <p class="section-intro" data-i18n="plan.intro">
+            Sábado, 26 de junio de 2027 · De 12:00 h a 22:15 h en la Barraca Fang i Pallús.
+          </p>
+
+          <div class="active-moment-box" aria-live="polite">
+            <span class="mono-tag" data-i18n="plan.nowViewing">Ritual actual</span>
+            <div class="active-moment-time" id="active-moment-time">12:00 h</div>
+            <div class="active-moment-title" id="active-moment-title" data-i18n="plan.t1200Title">Apertura de las verjas</div>
+          </div>
+
+          <!-- Grabado victoriano en latón: Esqueleto caballero dando la bienvenida -->
+          <div class="engraving-card" aria-hidden="true">
+            <svg class="engraving-svg" viewBox="0 0 180 170">
+              <!-- Marco arqueado -->
+              <path d="M18 162 L18 58 A72 52 0 0 1 162 58 L162 162 Z" fill="none" stroke="#B89552" stroke-width="1" opacity="0.35"/>
+              <!-- Luna creciente detrás -->
+              <path d="M126 32 A16 16 0 1 0 144 52 A12 12 0 1 1 126 32 Z" fill="#D96B27" opacity="0.4"/>
+              <!-- Chistera levantada -->
+              <g stroke="#B89552" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M108 32 L134 26 L138 42 L112 48 Z" fill="#171316"/>
+                <line x1="102" y1="49" x2="144" y2="40"/>
+                <!-- Cráneo elegante -->
+                <ellipse cx="78" cy="54" rx="14" ry="15" fill="#171316"/>
+                <circle cx="73" cy="52" r="2.7" fill="#EAE0CF"/>
+                <circle cx="84" cy="52" r="2.7" fill="#EAE0CF"/>
+                <polygon points="78.5,56 76.5,60 80.5,60" fill="#B89552"/>
+                <path d="M72 64 L85 64 M75 62 L75 66 M78.5 62 L78.5 66 M82 62 L82 66"/>
+                <!-- Frac victoriano y pajarita carmesí -->
+                <path d="M62 72 L94 72 L102 128 L84 122 L78 148 L72 122 L54 128 Z" fill="#141115"/>
+                <polygon points="78,74 71,70 71,78" fill="#8C1D24" stroke="none"/>
+                <polygon points="78,74 85,70 85,78" fill="#8C1D24" stroke="none"/>
+                <!-- Brazo saludando con chistera -->
+                <path d="M93 78 Q112 72 118 48"/>
+                <!-- Bastón elegante -->
+                <path d="M62 84 Q48 102 52 152"/>
+                <circle cx="51" cy="112" r="2.5" fill="#B89552"/>
+              </g>
+              <!-- Calabaza a los pies -->
+              <g transform="translate(110, 126)">
+                <ellipse cx="18" cy="18" rx="15" ry="11" fill="#C4561A" stroke="#B89552" stroke-width="1"/>
+                <polygon points="11,15 16,13 15,18" fill="#0B0A0C"/>
+                <polygon points="25,15 20,13 21,18" fill="#0B0A0C"/>
+                <path d="M11 22 Q18 26 25 22" fill="none" stroke="#0B0A0C" stroke-width="1.8"/>
+              </g>
+            </svg>
+            <span class="engraving-caption" data-i18n="plan.engravingCaption">«Puntualidad cadavérica recomendada»</span>
+          </div>
+        </div>
+
+        <div class="timeline-track-wrap">
+          <!-- Hilo vertical de latón que se ilumina con fuego al hacer scroll -->
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-rail-fill" id="timeline-rail-fill"></div>
+          </div>
+
+          <ol class="timeline" id="schedule-timeline">
+            <li class="timeline-item is-active" data-time="12:00 h" data-title-key="plan.t1200Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">12:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1200Title">Apertura de las verjas</h3>
+                <p data-i18n="plan.t1200Desc">Llegada y recepción de invitados en la Barraca Fang i Pallús (nuestro mayordomo Lurch vigilará la entrada).</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="12:30 h" data-title-key="plan.t1230Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">12:30 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1230Title">Invocación de bienvenida</h3>
+                <p data-i18n="plan.t1230Desc">Nos reunimos todos para celebrar nuestra unión: compartirán unas palabras algunos amigos y nosotros mismos.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="13:30 h" data-title-key="plan.t1330Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">13:30 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1330Title">Cóctel de arroces y pócimas</h3>
+                <p data-i18n="plan.t1330Desc">Banquete en formato cóctel con degustación de arroces valencianos dignos del mejor aquelarre gastronómico.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="15:00 h" data-title-key="plan.t1500Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">15:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1500Title">Baile de los monstruos</h3>
+                <p data-i18n="plan.t1500Desc">Comienza el tardeo con música, baile y algún que otro paso de tango a lo Gómez y Morticia.</p>
+              </div>
+            </li>
+            <li class="timeline-item timeline-item-optional" data-time-key="plan.tBoatTime" data-title-key="plan.tBoatTitle">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time" data-i18n="plan.tBoatTime">Tarde</span>
+              <div class="event-detail">
+                <div class="timeline-heading-row">
+                  <h3 data-i18n="plan.tBoatTitle">Travesía en barca por la Albufera</h3>
+                  <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+                </div>
+                <p data-i18n="plan.tBoatDesc">Estamos valorando organizar un paseo en barca entre los juncos esa misma tarde (prometemos que la criatura de la laguna es amistosa). Según interés en el RSVP.</p>
+                <a href="#rsvp" class="timeline-inline-link" data-i18n="plan.tBoatCta">Indicar interés en el RSVP &rarr;</a>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="19:00 h" data-title-key="plan.t1900Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">19:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1900Title">Elixir de Orxata</h3>
+                <p data-i18n="plan.t1900Desc">¿Has probado la orxata? Parada refrescante con nuestra pócima valenciana más tradicional antes de que caiga la noche.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="21:00 h" data-title-key="plan.t2100Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">21:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t2100Title">Resopón nocturno</h3>
+                <p data-i18n="plan.t2100Desc">Un bocado reparador para recargar fuerzas antes del último conjuro en la pista.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="22:15 h" data-title-key="plan.t2215Title">
+              <span class="timeline-candle" aria-hidden="true"><span class="candle-flame"></span></span>
+              <span class="time">22:15 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t2215Title">Regreso antes de medianoche</h3>
+                <p data-i18n="plan.t2215Desc">Cerramos las puertas de la barraca y emprendemos la vuelta a Valencia antes de que los carruajes vuelvan a ser calabazas.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. LA MANSIÓN (UBICACIÓN) -->
+    <section id="ubicacion" class="section section-obsidian">
+      <div class="container editorial-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">03 · CAPÍTULO III</span>
+          <h2 class="section-heading" data-i18n="location.title">La Mansión</h2>
+          <p class="venue-name-display">Barraca Fang i Pallús - Club Alcatí</p>
+          <p class="venue-address" data-i18n="location.address">Carretera del Palmar, 11 · Poblados del Sur · 46012 València</p>
+          <p class="venue-lore" data-i18n="location.lore">
+            Enclavada entre agua, palmeras y cañaverales de El Palmar: nuestra particular Mansión Addams a orillas de la Albufera.
+          </p>
+          <div class="location-cta-wrap">
+            <a href="https://maps.app.goo.gl/sRr7238iVM1TorMk7" target="_blank" rel="noopener noreferrer" class="btn-crimson magnet-target">
+              <span class="btn-text" data-i18n="location.btnVenue">Abrir en Google Maps</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="venue-photo-frame ornate-frame reveal-up">
+          <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+          <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+          <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+          <span class="corner-ornament corner-br" aria-hidden="true"></span>
+          <img
+            src="images/barraca-night.jpg"
+            alt="Barraca Fang i Pallús iluminada por la luna creciente con calabazas talladas, faroles de hierro y un gato negro en El Palmar"
+            data-i18n-alt="photos.altBarraca"
+            class="venue-photo"
+            width="1344"
+            height="756"
+            decoding="async">
+          <figcaption class="venue-photo-caption" data-i18n="location.photoCaption">Barraca Fang i Pallús · El Palmar bajo la luna</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 04. CÓMO LLEGAR ENTRE LA BRUMA -->
+    <section id="como-llegar" class="section section-crypt">
+      <div class="container editorial-split getting-there-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">04 · CAPÍTULO IV</span>
+          <h2 class="section-heading" data-i18n="gettingThere.title">Cómo llegar entre la bruma</h2>
+          <p class="section-intro" data-i18n="gettingThere.intro">Tres rutas seguras para alcanzar la Barraca Fang i Pallús sin perderse en el pantano.</p>
+          <p class="expand-hint" data-i18n="gettingThere.expandHint">Pulsa en cada opción para desplegar el pergamino.</p>
+        </div>
+
+        <div class="accordion-list reveal-up">
+          <!-- Opción 1: Vehículo propio + Parking -->
+          <article class="accordion-card" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-coche">
+              <span class="accordion-head-main">
+                <span class="accordion-meta">
+                  <span class="mono-tag" data-i18n="gettingThere.carTag">01 · CARRUAJE PROPIO</span>
+                  <span class="status-tag status-tag-confirmed" data-i18n="status.confirmed">Confirmado</span>
+                </span>
+                <span class="accordion-title" data-i18n="gettingThere.carTitle">En tu propio vehículo</span>
+              </span>
+              <span class="accordion-cue">
+                <span class="accordion-cue-text" data-accordion-label data-i18n="gettingThere.open">Ver detalles</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-coche" hidden>
+              <div class="accordion-panel-inner">
+                <p data-i18n="gettingThere.carBody">
+                  Puedes aparcar tu coche (o coche fúnebre) en el pin del parking situado a escasos metros andando de la Barraca Fang i Pallús - Club Alcatí.
+                </p>
+                <p class="small-note" data-i18n="gettingThere.carCoords">Coordenadas del parking: 39.314592, -0.317937</p>
+                <div class="accordion-actions">
+                  <a href="https://maps.app.goo.gl/1GZ1zCu7ZxoaZ1V17" target="_blank" rel="noopener noreferrer" class="map-link-btn map-link-primary" data-i18n="gettingThere.btnParking">
+                    Abrir Parking en Maps &rarr;
+                  </a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=39.3145921,-0.3179373&amp;destination=Barraca+Fang+i+Pall%C3%BAs+-+Club+Alcat%C3%AD,+Carretera+Palmar,+11,+46012+Val%C3%A8ncia&amp;travelmode=walking" target="_blank" rel="noopener noreferrer" class="map-link-btn" data-i18n="gettingThere.btnWalk">
+                    Ruta a pie hasta la barraca &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Opción 2: Autobús público EMT línea 24 -->
+          <article class="accordion-card" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-emt">
+              <span class="accordion-head-main">
+                <span class="accordion-meta">
+                  <span class="mono-tag">02 · EMT</span>
+                  <span class="status-tag status-tag-confirmed" data-i18n="status.line24">Línea 24</span>
+                </span>
+                <span class="accordion-title" data-i18n="gettingThere.emtTitle">Autobús público EMT</span>
+              </span>
+              <span class="accordion-cue">
+                <span class="accordion-cue-text" data-accordion-label data-i18n="gettingThere.open">Ver detalles</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-emt" hidden>
+              <div class="accordion-panel-inner">
+                <p data-i18n="gettingThere.emtBody">
+                  La línea 24 de la EMT de Valencia llega hasta El Palmar y os deja a unos 400 metros andando de la barraca.
+                </p>
+                <p class="small-note" data-i18n="gettingThere.emtNote">Y para el regreso, nadie se queda atrapado en la niebla: al final de la velada organizaremos huecos en coches o compartiremos taxis para volver juntos a Valencia.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Opción 3: Autobús organizado -->
+          <article class="accordion-card" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-bus">
+              <span class="accordion-head-main">
+                <span class="accordion-meta">
+                  <span class="mono-tag">03 · BUS</span>
+                  <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+                </span>
+                <span class="accordion-title" data-i18n="gettingThere.busTitle">Autobús organizado</span>
+              </span>
+              <span class="accordion-cue">
+                <span class="accordion-cue-text" data-accordion-label data-i18n="gettingThere.open">Ver detalles</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-bus" hidden>
+              <div class="accordion-panel-inner">
+                <p data-i18n="gettingThere.busBody">
+                  Estamos valorando fletar un autobús ida y vuelta desde Valencia (regreso a las 22:15 h). Indícanos en el formulario si subirías a bordo.
+                </p>
+                <p class="small-note" data-i18n="gettingThere.busNote">Punto de recogida y hora de salida: por confirmar.</p>
+                <div class="accordion-actions">
+                  <a href="#rsvp" class="map-link-btn" data-i18n="gettingThere.btnRsvp">
+                    Indicar en el RSVP &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. ETIQUETA MACABRA (DRESS CODE Y CONSEJOS) -->
+    <section id="dress-code" class="section section-obsidian">
+      <div class="container editorial-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">05 · CAPÍTULO V</span>
+          <h2 class="section-heading" data-i18n="dress.title">Etiqueta y consejos</h2>
+          <figure class="dress-photo-frame ornate-frame-sm">
+            <img
+              src="images/garden-gothic.jpg"
+              alt="Jardín nocturno de césped con mesas iluminadas por candelabros, calabazas talladas y una criatura amistosa asomando en la Albufera"
+              data-i18n-alt="photos.altGarden"
+              width="1248"
+              height="832"
+              decoding="async">
+            <figcaption class="dress-photo-caption" data-i18n="dress.photoCaption">Césped embrujado y sombra junto a la Albufera</figcaption>
+          </figure>
+        </div>
+
+        <div class="section-content-col">
+          <div class="dress-card reveal-up">
+            <div class="dress-header">
+              <span class="mono-tag" data-i18n="dress.styleLabel">Etiqueta sugerida</span>
+              <span class="dress-pill" data-i18n="dress.styleValue">Smart-casual · Toque Addams</span>
+            </div>
+            <p class="dress-body" data-i18n="dress.body">
+              El negro luto victoriano siempre favorece, pero a finales de junio en Valencia hace calor incluso para los vampiros. El jardín tiene césped, así que venid cómodos, con tejidos frescos y calzado plano o zapatillas (evitar tacones finos que se claven en la tierra).
+            </p>
+            <div class="dress-chips">
+              <span class="dress-chip" data-i18n="dress.tip1">Negro Addams opcional · Tejidos frescos</span>
+              <span class="dress-chip" data-i18n="dress.tip2">Calzado cómodo para césped</span>
+              <span class="dress-chip" data-i18n="dress.tip3">Sin tacones finos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. SECRETOS Y MÁS INFORMACIÓN -->
+    <section id="mas-info" class="section section-crypt">
+      <div class="container">
+        <div class="section-header-row reveal-up">
+          <div>
+            <span class="chapter-num">06 · CAPÍTULO VI</span>
+            <h2 class="section-heading" data-i18n="moreInfo.title">Secretos y más información</h2>
+          </div>
+        </div>
+
+        <div class="three-col-editorial">
+          <article class="gothic-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag" data-i18n="travel.stayTag">01 · REFUGIO</span>
+                <span class="status-tag status-tag-confirmed" data-i18n="status.personalHelp">Estamos aquí</span>
+              </div>
+              <h3 data-i18n="travel.stayTitle">Alojamiento</h3>
+              <p data-i18n="travel.stayBody">
+                Para quienes viajáis desde tierras lejanas (con o sin ataúd de viaje), queremos que vuestra estancia en Valencia sea comodísima. Escribidnos personalmente y os recomendaremos los mejores rincones y ubicaciones.
+              </p>
+            </div>
+            <p class="small-note" data-i18n="travel.stayNote">Contadnos vuestras fechas y preferencias por WhatsApp y os ayudaremos con mucho cariño.</p>
+          </article>
+
+          <article class="gothic-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag" data-i18n="moreInfo.giftsTag">02 · OFRENDAS</span>
+              </div>
+              <h3 data-i18n="gifts.title">Regalos</h3>
+              <p data-i18n="gifts.body">
+                No necesitamos reliquias ni cofres de oro: vuestra presencia es el mejor conjuro. Lo único que deseamos es celebrar nuestra boda y estos 20 años juntos con vosotros.
+              </p>
+            </div>
+          </article>
+
+          <article class="gothic-card reveal-up" id="fotos">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag" data-i18n="moreInfo.photosTag">03 · DAGUERROTIPOS</span>
+              </div>
+              <h3 data-i18n="photos.title">Fotos del día</h3>
+              <p data-i18n="photos.body">
+                Crearemos un álbum compartido en Google Fotos para reunir todos los retratos, brindis y apariciones espectrales de la velada.
+              </p>
+            </div>
+            <p class="small-note" data-i18n="photos.note">Enlace y código QR al álbum: lo compartiremos antes del evento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. FORMULARIO DE ASISTENCIA CON SELLO DE LACRE (MODO DEMO SEGURO) -->
+    <section id="rsvp" class="section section-obsidian">
+      <div class="container rsvp-layout">
+        <div class="rsvp-intro-col reveal-up">
+          <span class="chapter-num">07 · CAPÍTULO VII</span>
+          <h2 class="section-heading" data-i18n="rsvp.title">Sella tu asistencia</h2>
+          <p class="section-intro" data-i18n="rsvp.intro">
+            Por favor, firma este pergamino para ayudarnos a preparar los arroces, pócimas y transporte.
+          </p>
+          <div class="rsvp-side-meta">
+            <span class="brass-hairline" aria-hidden="true"></span>
+            <p data-i18n="rsvp.sideNote">
+              Te llevará menos de un minuto. Esta edición Halloween funciona en modo demostración interactivo (no altera la hoja oficial de invitados).
+            </p>
+          </div>
+
+          <!-- Sello de lacre K&S -->
+          <div class="wax-seal-wrap" id="wax-seal" aria-hidden="true">
+            <svg class="wax-seal-svg" viewBox="0 0 120 120">
+              <defs>
+                <radialGradient id="waxGrad" cx="38%" cy="32%" r="68%">
+                  <stop offset="0%" stop-color="#C9333E"/>
+                  <stop offset="55%" stop-color="#8C1D24"/>
+                  <stop offset="100%" stop-color="#4A0D12"/>
+                </radialGradient>
+              </defs>
+              <path d="M60 6 C72 4 82 12 92 17 C103 22 112 31 112 44 C112 55 117 65 111 76 C106 86 102 98 90 105 C79 111 69 114 57 113 C45 112 32 111 23 102 C14 93 8 83 8 70 C8 58 4 46 11 35 C18 24 26 14 38 10 C47 7 52 7 60 6 Z" fill="url(#waxGrad)"/>
+              <circle cx="60" cy="60" r="40" fill="none" stroke="#5E1016" stroke-width="3"/>
+              <circle cx="60" cy="60" r="36" fill="none" stroke="#E0767B" stroke-width="0.9" opacity="0.5"/>
+              <text x="60" y="68" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="24" font-weight="600" fill="#F2D7D5" letter-spacing="1">K&amp;S</text>
+            </svg>
+          </div>
+        </div>
+
+        <form id="rsvp-form" class="rsvp-form reveal-up" novalidate>
+          <div class="form-group">
+            <label for="guest-name" class="field-label" data-i18n="rsvp.nameLabel">Nombre y apellidos *</label>
+            <input type="text" id="guest-name" name="guestName" required placeholder="Ej. Morticia García" data-i18n-placeholder="rsvp.namePlaceholder" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="guest-email" class="field-label" data-i18n="rsvp.emailLabel">Correo electrónico *</label>
+            <input type="email" id="guest-email" name="guestEmail" required placeholder="nombre@mansion.com" data-i18n-placeholder="rsvp.emailPlaceholder" autocomplete="email">
+            <p class="field-hint" data-i18n="rsvp.emailHint">Solo lo usaremos para enviaros mensajes importantes por lechuza (o correo).</p>
+          </div>
+
+          <fieldset class="form-group">
+            <legend class="field-label" data-i18n="rsvp.attendingLegend">¿Acudirás a nuestra velada? *</legend>
+            <div class="choice-grid">
+              <label class="choice-pill">
+                <input type="radio" name="attending" value="si" required>
+                <span class="choice-pill-ui" data-i18n="rsvp.attendingYes">Sí, allí estaré</span>
+              </label>
+              <label class="choice-pill">
+                <input type="radio" name="attending" value="no">
+                <span class="choice-pill-ui" data-i18n="rsvp.attendingNo">No podré asistir</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Campos condicionales si asiste -->
+          <div id="attending-details" class="conditional-block hidden">
+            <div class="rsvp-adults-note" role="note">
+              <span class="candle-dot" aria-hidden="true"></span>
+              <span data-i18n="rsvp.adultsNote">Celebración solo para adultos (sin niños).</span>
+            </div>
+
+            <fieldset class="form-group">
+              <legend class="field-label" data-i18n="rsvp.companionLegend">¿Vienes con acompañante?</legend>
+              <div class="choice-grid choice-grid-compact">
+                <label class="choice-pill">
+                  <input type="radio" name="hasCompanion" value="no" checked>
+                  <span class="choice-pill-ui" data-i18n="common.no">No</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="hasCompanion" value="si">
+                  <span class="choice-pill-ui" data-i18n="common.yes">Sí</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group hidden" id="companion-name-group">
+              <label for="companion-name" class="field-label" data-i18n="rsvp.companionNameLabel">Nombre del acompañante *</label>
+              <input type="text" id="companion-name" name="companionName" placeholder="Nombre y apellidos" data-i18n-placeholder="rsvp.companionPlaceholder">
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-card">
+                <input type="checkbox" id="has-allergies" name="hasAllergies">
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span data-i18n="rsvp.allergiesCheck">Tengo alguna alergia, intolerancia o alergia al ajo (o mi acompañante)</span>
+              </label>
+            </div>
+
+            <div class="form-group hidden" id="allergies-details-group">
+              <label for="allergies-text" class="field-label" data-i18n="rsvp.allergiesLabel">Indícanos cuáles</label>
+              <textarea id="allergies-text" name="allergiesText" rows="3"></textarea>
+            </div>
+
+            <fieldset class="form-group">
+              <legend class="field-label" data-i18n="rsvp.busLegend">¿Utilizarías el autobús organizado desde Valencia?</legend>
+              <div class="choice-grid choice-grid-compact">
+                <label class="choice-pill">
+                  <input type="radio" name="useBus" value="si">
+                  <span class="choice-pill-ui" data-i18n="common.yes">Sí</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="useBus" value="no">
+                  <span class="choice-pill-ui" data-i18n="common.no">No</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="field-label" data-i18n="rsvp.boatLegend">¿Te apuntarías al paseo en barca por la Albufera esa tarde?</legend>
+              <div class="choice-grid choice-grid-compact">
+                <label class="choice-pill">
+                  <input type="radio" name="boatTrip" value="si">
+                  <span class="choice-pill-ui" data-i18n="common.yes">Sí</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="boatTrip" value="no">
+                  <span class="choice-pill-ui" data-i18n="common.no">No</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <button type="submit" class="btn-crimson btn-submit magnet-target" id="rsvp-submit">
+            <span class="btn-text" data-i18n="rsvp.submit">Sellar asistencia</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+
+          <div id="rsvp-feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 08. CONTACTO / INVOCACIONES -->
+    <section id="contacto" class="section section-contact">
+      <div class="container contact-inner reveal-up">
+        <div class="contact-bat-row" aria-hidden="true">
+          <span class="brass-line"></span>
+          <svg class="contact-bat-svg" viewBox="0 0 64 28">
+            <path d="M2 14 Q14 2 24 12 L28 7 L32 12 L36 7 L40 12 Q50 2 62 14 Q52 13 46 21 Q40 15 32 23 Q24 15 18 21 Q12 13 2 14 Z" fill="#B89552"/>
+          </svg>
+          <span class="brass-line"></span>
+        </div>
+        <h2 class="section-heading" data-i18n="contact.title">¿Alguna duda desde el más allá?</h2>
+        <p data-i18n="contact.body">No hace falta sesión de espiritismo: si tenéis cualquier pregunta, escribidnos directamente por WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Kasia <span class="brand-amp">&amp;</span> Santiago</div>
+      <p data-i18n="footer.text">Kasia &amp; Santiago · Edición Halloween &amp; Familia Addams · 20 Aniversario · 26 de junio de 2027 · El Palmar, Valencia</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
